@@ -58,8 +58,9 @@ Every profile is independent, so you can run two people side by side:
 ./target/release/groupchat --profile bob --port 7778
 ```
 
-(or set the port in ⚙ Settings, then lock/unlock to apply). Then exchange contact codes (🔑 button) and add each
-other (＋ next to *Direct messages*).
+Each profile needs its own listen port: use `--port`, or set it in ⚙ Settings
+and lock/unlock to apply. Then exchange contact codes (🔑 button) and add each
+other (+ next to *Direct messages*).
 
 ### Chatting across computers
 
